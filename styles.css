@@ -1,0 +1,150 @@
+body {
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header {
+    text-align: center;
+    position: sticky;
+    padding: 25px 18px;
+    margin: 0%;
+    border-radius: 15px;
+    background-color: green;
+    color: white;
+}
+
+nav {
+    text-align: center;
+    margin-top: 25px;
+    padding: 25px 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: white;
+}
+
+.section {
+    background-color: wheat;
+}
+
+.batsman {
+    text-align: center;
+    color: black;
+    background-color: blue;
+    margin-top: 18px;
+    border-radius: 10px;
+}
+
+.batter  {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.div {
+    text-align: center;
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    padding: 15px 18px;
+    margin-bottom: 60px;
+    width: 40%;
+    border-radius: 25px;
+}
+
+.btn {
+    background-color: greenyellow;
+    border-color: brown;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bolder; 
+    width: 100%; 
+    margin-bottom: 15px;
+    transition: 0.04s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    transform: translateY(-0.4s);
+} 
+
+.fast-bowler {
+    text-align: center;
+}
+
+.bowler-f {
+    color: black;
+    background-color: red;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.bowler {
+    background-color: #3f3f3f;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.spin-bowler {
+    text-align: center;
+}
+
+.spin {
+    background-color: magenta;
+    color: black;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.bowler-s {
+    background-color: lightskyblue;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.wicket-keeper {
+    text-align: center;
+}
+
+.keeper-batsman {
+    background-color: blueviolet;
+    color: black;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.keeper {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #3e4;
+}
+
+.all-rounder {
+    text-align: center;
+}
+
+.al {
+    background-color: pink;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.bat-bowl {
+    background-color: azure;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px 20px;
+    background-color: #84e;
+}
